@@ -1,0 +1,18 @@
+{
+  "name": "line-muscle-bot",
+  "version": "1.0.0",
+  "description": "LINE筋トレ管理Bot - 毎日の筋トレ報告をトラッキング",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "@line/bot-sdk": "^9.7.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "googleapis": "^146.0.0",
+    "node-cron": "^3.0.3"
+  }
+}
